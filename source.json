@@ -1,0 +1,72 @@
+{
+  "name": "self-sidestore-source",
+  "subtitle": "TauriTavern 和知乎--",
+  "description": "个人维护的 SideStore 源，IPA 来自各项目的 GitHub Releases。",
+  "website": "https://github.com/Mizar004/self-sidestore-source",
+  "apps": [
+    {
+      "name": "TauriTavern",
+      "bundleIdentifier": "com.tauritavern.client",
+      "developerName": "Darkatse",
+      "localizedDescription": "使用 Tauri 和 Rust 构建的 SillyTavern 客户端。",
+      "iconURL": "https://raw.githubusercontent.com/Darkatse/TauriTavern/v2.5.1/src-tauri/crates/tauritavern/gen/apple/Assets.xcassets/AppIcon.appiconset/AppIcon-Light.png",
+      "version": "2.5.1",
+      "versionDate": "2026-11-30T09:36:57Z",
+      "downloadURL": "https://github.com/Darkatse/TauriTavern/releases/download/v2.5.1/TauriTavern-2.5.1-ios-arm64.ipa",
+      "size": 63908575,
+      "versions": [
+        {
+          "version": "2.5.1",
+          "date": "2026-11-30T09:36:57Z",
+          "downloadURL": "https://github.com/Darkatse/TauriTavern/releases/download/v2.5.1/TauriTavern-2.5.1-ios-arm64.ipa",
+          "size": 63908575,
+          "minOSVersion": "15.0",
+          "sha256": "999f85f91ba5cf94c900a7bef32f9a4b25c13d5491a6ab108e95d39010348d4f"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.increased-memory-limit",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "TauriTavern uses the camera only to scan LAN Sync pairing QR codes between your devices.",
+          "NSLocalNetworkUsageDescription": "TauriTavern uses Local Network access only for LAN Sync between your devices on the same Wi‑Fi.",
+          "NSPhotoLibraryAddUsageDescription": "TauriTavern saves images to your photo library only when you choose to save an image."
+        }
+      }
+    },
+    {
+      "name": "知乎--",
+      "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
+      "developerName": "huamurui",
+      "localizedDescription": "轻量第三方知乎客户端，支持浏览热榜、回答和评论。",
+      "iconURL": "https://raw.githubusercontent.com/huamurui/zhihu-minus-minus/v0.10.1/src/assets/images/icon.png",
+      "version": "0.10.1",
+      "versionDate": "2026-11-25T07:00:41Z",
+      "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
+      "size": 14916202,
+      "versions": [
+        {
+          "version": "0.10.1",
+          "date": "2026-11-25T07:00:41Z",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
+          "size": 14916202,
+          "minOSVersion": "16.4",
+          "sha256": "a5f8a78eeb5a4ebef918a96f39c6dfabd6236579a42fd3b5949a9673e9928669"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Allow app to access your camera",
+          "NSFaceIDUsageDescription": "Allow app to access your Face ID biometric data.",
+          "NSMicrophoneUsageDescription": "Allow app to access your microphone",
+          "NSPhotoLibraryAddUsageDescription": "Allow app to save photos",
+          "NSPhotoLibraryUsageDescription": "允许知乎--访问你的照片，以便在评论和正文中上传图片。"
+        }
+      }
+    }
+  ],
+  "news": []
+}
