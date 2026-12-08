@@ -1,6 +1,6 @@
 {
   "name": "self-sidestore-source",
-  "subtitle": "TauriTavern 和知乎--",
+  "subtitle": "TauriTavern、知乎-- 和 Andarium",
   "description": "个人维护的 SideStore 源，IPA 来自各项目的 GitHub Releases。",
   "website": "https://github.com/Mizar004/self-sidestore-source",
   "apps": [
@@ -66,6 +66,27 @@
           "NSPhotoLibraryUsageDescription": "允许知乎--访问你的照片，以便在评论和正文中上传图片。"
         }
       }
+    },
+    {
+      "name": "Andarium",
+      "bundleIdentifier": "com.imxieyi.andarium",
+      "developerName": "imxieyi",
+      "localizedDescription": "在 iPhone 和 iPad 上运行 Android 的应用，基于 Kernarium。需要 iOS/iPadOS 26 或更新版本。",
+      "iconURL": "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/andarium.png",
+      "version": "1.2",
+      "versionDate": "2026-12-01T00:00:00Z",
+      "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
+      "size": 1269242800,
+      "versions": [
+        {
+          "version": "1.2",
+          "buildVersion": "19",
+          "date": "2026-12-01T00:00:00Z",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
+          "size": 1269242800,
+          "minOSVersion": "26.0"
+        }
+      ]
     }
   ],
   "news": []
