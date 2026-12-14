@@ -87,6 +87,27 @@
           "minOSVersion": "26.0"
         }
       ]
+    },
+    {
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "localizedDescription": "使用 Flutter 构建的跨平台番剧播放器。",
+      "iconURL": "https://raw.githubusercontent.com/Predidit/Kazumi/2.5.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+      "version": "2.5.0",
+      "versionDate": "2026-12-13T11:51:25Z",
+      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
+      "size": 30666036,
+      "versions": [
+        {
+          "version": "2.5.0",
+          "date": "2026-12-13T11:51:25Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
+          "size": 30666036,
+          "minOSVersion": "15.0",
+          "sha256": "4bd9e1d9fb8c02c8c79d823469b0be10d77764cb3da47a9e1e668c61d3324255"
+        }
+      ]
     }
   ],
   "news": []
